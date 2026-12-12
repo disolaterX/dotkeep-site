@@ -113,3 +113,4 @@ section{padding:64px 0}
 .tiers{grid-template-columns:1fr}
 }
 .cta h2{max-width:none}
+.phone.slot{display:grid;place-items:center;padding:24px;text-align:center;background:var(--ink);color:var(--lime);border:2px dashed var(--lime);font:600 15px "Space Grotesk",sans-serif}
