@@ -1,0 +1,8 @@
+# Dotkeep
+
+> Dotkeep: Private Photo Vault is an iPhone and iPad app that keeps photos, videos and files encrypted on the device. It opens with a pattern drawn on a 4 by 4 grid of dots. No account, no analytics, no servers of its own; App Store privacy label: Data Not Collected.
+
+- [Home](https://dotkeep.disolaterx.com/): features, free and Pro.
+- [Help & Support](https://dotkeep.disolaterx.com/support.html): forgotten pattern, recovery words, duress vault, backup and restore, export.
+- [Privacy Policy](https://dotkeep.disolaterx.com/privacy.html)
+- [Terms of Use](https://dotkeep.disolaterx.com/terms.html)
