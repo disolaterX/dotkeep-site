@@ -6,7 +6,7 @@
 <title>Dotkeep: Private Photo Vault for iPhone</title>
 <meta name="description" content="Dotkeep keeps photos, videos and files encrypted on your iPhone. It opens with a pattern only you know. No account, no analytics, no servers of ours.">
 <link rel="canonical" href="https://dotkeep.disolaterx.com/">
-<meta name="theme-color" content="#2A3CF4">
+<meta name="theme-color" content="#2B3BF2">
 <link rel="icon" href="assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/fonts/SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
@@ -48,107 +48,110 @@
 </script>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <div class="nav">
-      <a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">Dotkeep</a>
-      <nav><a class="opt" href="#features">Features</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<header class="hero dots">
+  <div class="wrap nav">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">Dotkeep</a>
+    <nav><a class="opt" href="#try">Try it</a><a class="opt" href="#pro">Pro</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy rise">
+      <h1>Your private <em>photo vault.</em></h1>
+      <p class="lede">Photos, videos and files, encrypted on your iPhone. It opens with a pattern only you know.</p>
+      <a class="pill lime" href="#try">Draw a pattern</a>
     </div>
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <h1>Locked by a pattern <em>only you know.</em></h1>
-        <p class="lede">Dotkeep keeps photos, videos and files encrypted on your iPhone. No account, no analytics, no servers of ours.</p>
-        <span class="store" role="link" aria-disabled="true">Coming soon on the App Store</span>
-      </div>
-      <div class="phones">
-        <div class="phone"><picture><source srcset="assets/img/library-real-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/library-real-light.webp" width="600" height="1075" alt="Dotkeep Library: a grid of private photos and a PDF"></picture></div>
-        <div class="phone back"><img src="assets/img/28-lock-dark.webp" width="600" height="1304" alt="Dotkeep's Draw your pattern screen: a 4 by 4 grid of dots"></div>
-      </div>
+    <div class="stage" aria-hidden="false">
+      <svg class="trail" viewBox="0 0 500 600" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M250 40 L470 40 L470 250 L330 380 L480 560"/><circle cx="250" cy="40" r="13"/><circle cx="470" cy="40" r="13"/><circle cx="470" cy="250" r="13"/><circle cx="330" cy="380" r="13"/><circle cx="480" cy="560" r="13"/></svg>
+      <div class="phone hero-phone"><picture><source srcset="assets/img/library-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/library-light.webp" width="600" height="1304" alt="Dotkeep Library: a grid of private photos, a video and a PDF"></picture></div>
+      <img class="print p1" src="assets/img/p/97-birthday-cake.webp" width="520" height="520" alt="" loading="eager">
+      <img class="print p2" src="assets/img/p/94-sparkler.webp" width="520" height="347" alt="">
+      <img class="print p3" src="assets/img/p/99-holi-colour-hands.webp" width="520" height="347" alt="">
     </div>
   </div>
 </header>
 
 <main>
-<section id="features">
-  <div class="wrap">
-    <h2>A private place for your photos.</h2>
-    <div class="bento">
-      <article class="cell lime wide">
-        <div class="copy">
-          <h3>Opens with a pattern</h3>
-          <p>Connect at least 6 of 16 dots. No password, no account. Face ID is there if you want it, and off unless you turn it on.</p>
-        </div>
-        <div class="shot"><picture><source srcset="assets/img/01-welcome-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/01-welcome-light.webp" width="600" height="1304" alt="Dotkeep welcome screen with the pattern logo" loading="lazy"></picture></div>
-      </article>
-      <article class="cell">
-        <h3>Encrypted on this iPhone</h3>
-        <p>Every photo, video, file, folder name and thumbnail is encrypted with AES-256-GCM. Your pattern and a secret kept only on this iPhone unlock it.</p>
-      </article>
-      <article class="cell">
-        <h3>Photos, videos and files</h3>
-        <p>Add from Photos or Files, or shoot with Dotkeep's own camera so nothing lands in your camera roll. Sort into folders.</p>
-      </article>
-      <article class="cell blue wide">
-        <div class="copy">
-          <h3>More vaults, and a duress vault</h3>
-          <p>With Dotkeep Pro, each pattern opens its own vault, and nothing on screen shows how many there are. A duress vault's pattern opens it and erases every other vault, with no warning.</p>
-        </div>
-        <div class="shot"><img src="assets/img/41-settings-duress-dark.webp" width="600" height="1304" alt="Dotkeep Settings with Duress Vault turned on" loading="lazy"></div>
-      </article>
-      <article class="cell">
-        <h3>Nine recovery words</h3>
-        <p>At set-up you write down 9 words and pick two of them back. They are the only way in if you forget your pattern. Dotkeep never stores them.</p>
-      </article>
-      <article class="cell ink wide">
-        <div class="copy">
-          <h3>Backups stay locked</h3>
-          <p>With iCloud Backup on (the default, and you can switch it off), only encrypted copies go to your own iCloud account. Apple can't read them. Restore on a new iPhone with your 9 words.</p>
-        </div>
-        <div class="shot"><picture><source srcset="assets/img/12-backup-step-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/12-backup-step-light.webp" width="600" height="1095" alt="Dotkeep's Back up to iCloud? screen" loading="lazy"></picture></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="privacy" class="promise">
-  <div class="wrap">
-    <h2>Dotkeep collects no data.</h2>
-    <p class="intro">Its App Store privacy label is Data Not Collected. Here is what that means in practice.</p>
-    <dl class="points">
-      <div><dt>No account</dt><dd>Nothing to sign up for. No email, no reset link.</dd></div>
-      <div><dt>No servers of ours</dt><dd>Nothing you add is sent to us. No analytics, no ads.</dd></div>
-      <div><dt>Only you can open it</dt><dd>Your pattern and recovery words never leave the device.</dd></div>
-      <div><dt>Covered when it matters</dt><dd>The screen is hidden in the app switcher and while it is recorded or mirrored. Dotkeep locks when you leave it.</dd></div>
-      <div><dt>Encrypted backups</dt><dd>iCloud Backup is optional. Apple stores only encrypted, padded pieces.</dd></div>
-      <div><dt>Plain about limits</dt><dd>No app can block screenshots, and the space Dotkeep uses is visible. The in-app Security page says so.</dd></div>
-    </dl>
-    <p><a href="privacy.html">Read the privacy policy</a></p>
-  </div>
-</section>
-
-<section id="pro">
-  <div class="wrap plans">
-    <div>
-      <h2>Start free. Add room when you need it.</h2>
-      <div class="tiers">
-        <div class="tier">
-          <h3>Free</h3>
-          <ul><li>1 vault</li><li>100 photos and 10 videos</li><li>Encrypted iCloud backup</li><li>Camera and folders</li></ul>
-        </div>
-        <div class="tier pro">
-          <h3>Dotkeep Pro</h3>
-          <ul><li>More vaults, one pattern each</li><li>Unlimited photos and videos</li><li>A duress vault</li><li>Two plain-looking app icons</li></ul>
-        </div>
+<section id="try" class="try">
+  <div class="wrap try-grid">
+    <div class="pad-card">
+      <svg id="pad" class="pad" viewBox="0 0 400 400" role="img" aria-label="A 4 by 4 grid of dots. Drag across at least 6 of them."></svg>
+      <p id="pad-msg" class="pad-msg" aria-live="polite">Drag across at least 6 dots.</p>
+      <div class="fan" aria-hidden="true">
+        <img src="assets/img/p/91-diwali-rangoli-night.webp" alt="" loading="lazy">
+        <img src="assets/img/p/25-pet-dog.webp" alt="" loading="lazy">
+        <img src="assets/img/p/95-wedding-rings.webp" alt="" loading="lazy">
       </div>
-      <p class="note">Pro comes monthly, yearly with a 7-day free trial, or as a one-time lifetime purchase. Prices are shown in the app. No ads in either.</p>
     </div>
-    <div class="phone"><picture><source srcset="assets/img/14-paywall-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/14-paywall-light.webp" width="600" height="1304" alt="Dotkeep Pro screen with Yearly, Monthly and Lifetime plans" loading="lazy"></picture></div>
+    <div class="try-copy">
+      <h2 class="reveal">No password. No account. Just your pattern.</h2>
+      <p>Connect at least 6 of 16 dots and Dotkeep opens. Try one here. Nothing you draw on this page leaves your browser.</p>
+      <p class="small">Face ID is there if you want it, off unless you turn it on.</p>
+    </div>
+  </div>
+</section>
+
+<section class="duress">
+  <div class="wrap duress-grid">
+    <div class="duress-copy">
+      <h2 class="reveal">One pattern erases the rest.</h2>
+      <p>With Dotkeep Pro, each pattern opens its own vault, and nothing on screen shows how many there are. A duress vault's pattern opens it and erases every other vault, with no warning.</p>
+    </div>
+    <div class="duress-art">
+      <div class="phone"><picture><source srcset="assets/img/41-settings-duress-dark.webp" media="(prefers-color-scheme: dark)"><img src="assets/img/41-settings-duress-light.webp" width="600" height="1304" alt="Dotkeep Settings with Duress Vault turned on" loading="lazy"></picture></div>
+      <span class="badge">PRO</span>
+      <span class="tag">Duress Vault: On</span>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap">
+    <div class="zero"><b>0</b><span>bytes of your data reach us.</span></div>
+    <h2 class="reveal">Who can see what.</h2>
+    <p class="intro">Straight from Dotkeep's own Security page. Its App Store privacy label is Data Not Collected.</p>
+  </div>
+  <ol class="rail" tabindex="0" aria-label="Who can see what">
+    <li><h3>Someone holding your unlocked iPhone</h3><p>They see a pattern pad. There is no list of vaults.</p></li>
+    <li><h3>Someone who forces you to open it</h3><p>Draw your duress vault's pattern. It opens and erases every other vault.</p></li>
+    <li><h3>A copy of the app's files</h3><p>Scrambled data. Opening it also needs a key kept in this iPhone's Keychain.</p></li>
+    <li><h3>iCloud and Apple</h3><p>Only encrypted, padded pieces are stored, in your own iCloud account.</p></li>
+    <li><h3>Us</h3><p>Nothing. No account, no analytics, no ads, no servers of ours.</p></li>
+    <li><h3>The honest limit</h3><p>No app can block screenshots, and the space Dotkeep uses is visible. Dotkeep says so in the app.</p></li>
+  </ol>
+</section>
+
+<section class="words">
+  <div class="wrap words-grid">
+    <div>
+      <h2 class="reveal">Forget the pattern? Nine words get you back.</h2>
+      <p>At set-up you write down 9 words and pick two of them back. Dotkeep never stores them. They also restore your vault on a new iPhone from an encrypted iCloud backup.</p>
+      <ol class="chips reveal" aria-label="Example recovery words">
+        <li>unstuffed</li><li>cataract</li><li>gradation</li><li>freeware</li><li>pureblood</li><li>flavorful</li><li>scrooge</li><li>fructose</li><li>wistful</li>
+      </ol>
+    </div>
+    <div class="phone tilt"><img src="assets/img/05-phrase-light.webp" width="600" height="1304" alt="Dotkeep's Write down these 9 words screen" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="pro" class="plans dots">
+  <div class="wrap">
+    <h2 class="reveal">Start free. Go Pro when you need room.</h2>
+    <div class="tiers reveal">
+      <div class="tier">
+        <h3>Free</h3>
+        <ul><li>1 vault</li><li>100 photos and 10 videos</li><li>Encrypted iCloud backup</li><li>Camera and folders</li><li>No ads</li></ul>
+      </div>
+      <div class="tier pro">
+        <h3>Dotkeep Pro</h3>
+        <ul><li>More vaults, one pattern each</li><li>Unlimited photos and videos</li><li>A duress vault</li><li>Two plain-looking app icons</li><li>No ads</li></ul>
+        <p>Monthly, yearly with a 7-day free trial, or once for life. Prices are shown in the app.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="faq" id="faq">
   <div class="wrap">
-    <h2>Before you ask.</h2>
+    <h2 class="reveal">Before you ask.</h2>
     <details><summary>What if I forget my pattern?</summary><p>On the Lock screen, tap Forgot Pattern? and type your 9 recovery words. Then draw a new pattern. Dotkeep shows 9 new words, and the old ones stop working.</p></details>
     <details><summary>What if I lose both my pattern and my recovery words?</summary><p>Then nobody can open that vault, including us. There is no account and no reset email. That is why set-up asks you to pick two of the words back.</p></details>
     <details><summary>Can Apple or you see my photos?</summary><p>No. They are encrypted on your iPhone before anything is stored. An iCloud backup holds only encrypted data in your own iCloud account.</p></details>
@@ -158,11 +161,11 @@
   </div>
 </section>
 
-<section class="cta">
+<section class="cta dots">
   <div class="wrap">
-    <h2>Dotkeep is coming to the App Store.</h2>
+    <h2 class="reveal">Coming soon to the App Store.</h2>
     <p>For iPhone, iOS 26 or later.</p>
-    <span class="store" role="link" aria-disabled="true">Coming soon on the App Store</span>
+    <span class="pill ink" role="link" aria-disabled="true">Coming soon</span>
   </div>
 </section>
 </main>
@@ -173,5 +176,6 @@
     <nav><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
   </div>
 </footer>
+<script src="pad.js" defer></script>
 </body>
 </html>
