@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dotkeep Privacy Policy</title>
-<meta name="description" content="Dotkeep collects no data. No account, no servers of ours, no analytics. Everything is encrypted on your device; optional iCloud backups hold only encrypted data.">
+<meta name="description" content="Dotkeep collects no data. No account, no servers of ours, no analytics. Everything is encrypted on your device; optional iCloud or Google Drive backups hold only encrypted data.">
 <link rel="canonical" href="https://dotkeep.disolaterx.com/privacy.html">
 <meta name="theme-color" content="#2A3CF4">
 <link rel="icon" href="assets/icon.png" type="image/png">
@@ -26,30 +26,43 @@
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Dotkeep · Effective 12 December 2026</p>
+<p class="muted">Dotkeep · Effective 26 December 2026</p>
 
 <h2>The short version</h2>
 <p>Dotkeep does not collect any data. Its App Store privacy label is <span class="label">Data Not Collected</span></p>
+<p>This policy covers Dotkeep for iPhone and Dotkeep for Android.</p>
 <p>Your photos, videos and files stay on your device, encrypted. We cannot see them, and there is no account for us to hold.</p>
 
 <h2>No account, no servers of ours</h2>
-<p>Dotkeep has no sign-up, no email and no login. It opens with a pattern you draw. We run no servers for Dotkeep, and nothing you add to it is sent to us. There are no analytics, no advertising, no tracking and no third-party SDKs.</p>
+<p>Dotkeep has no sign-up, no email and no login. It opens with a pattern you draw. We run no servers for Dotkeep, and nothing you add to it is sent to us. There are no analytics, no advertising and no tracking. The iPhone app contains no third-party SDKs. The Android app includes Google's own libraries for Google Play purchases and Google Drive access.</p>
 
 <h2>What stays on your device</h2>
 <p>Every photo, video, file, folder name and thumbnail you add is encrypted on your device with AES-256-GCM before it is stored. Your pattern and a secret kept only in this device's Keychain unlock it; your 9 recovery words unlock it too. Neither your pattern nor your recovery words leave the device, and Dotkeep never stores the recovery words.</p>
+<p>On Android, the secret is protected by the phone's Android Keystore.</p>
+<p>There is one short exception. When you record a video with Dotkeep's camera, or take a photo with it on iPhone, it is first written to Dotkeep's private storage. Dotkeep then encrypts it and deletes the unencrypted copy.</p>
 <p>Settings such as appearance and app icon are stored on the device.</p>
 
 <h2>iCloud backup (optional)</h2>
 <p>iCloud Backup is on by default at set-up, and you can turn it off at any time. When it is on, Dotkeep stores encrypted backup data in the private CloudKit database of your own iCloud account. Only encrypted, padded pieces are uploaded. Apple cannot read them, and we have no access to your iCloud account or its data. Apple's handling of iCloud is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
+<h2>Google Drive backup on Android (optional)</h2>
+<p>Google Drive backup is off until you turn it on, and you can turn it off at any time in Settings. When you turn it on, Google asks you to choose an account and allow access. Dotkeep asks for one permission only: to see, create and delete its own data in a hidden app folder in your Google Drive. It cannot see your other files, and it does not ask for your name or email address.</p>
+<p>Dotkeep uses this access only to back up your vaults and restore them. Only encrypted, padded pieces are uploaded. Google cannot read them. They go straight from your phone to your own Google Drive, so we never receive them, and we have no access to your Google Account.</p>
+<p>Turning backup off stops new backups and leaves the last one in your Drive. To delete it, open <a href="https://drive.google.com">Google Drive</a> on a computer, go to Settings › Manage apps, and next to Dotkeep click Options, then Delete hidden app data. Disconnecting Dotkeep from Drive on the same page can delete the backup too.</p>
+<p>To remove Dotkeep's access, open your Google Account's <a href="https://myaccount.google.com/linkedapps">linked apps</a>, select Dotkeep and remove its access. Dotkeep then makes no more backups until you connect it again.</p>
+<p>Dotkeep's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google's handling of Google Drive is covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
 <h2>Photos and camera</h2>
 <p>Dotkeep asks for access to Photos only when you choose to add photos from your library, and for the camera only when you open Dotkeep's camera. Pictures you take with Dotkeep's camera go straight into your vault, not your camera roll. If you ask Dotkeep to delete originals from Photos, iOS asks you to confirm first.</p>
+<p>On Android, Dotkeep does not ask for access to your gallery. Android's photo picker gives it only the items you choose. If you ask Dotkeep to remove the originals, Android asks you to confirm first and moves them to the trash.</p>
 
-<h2>Face ID</h2>
+<h2>Face ID, fingerprint and face unlock</h2>
 <p>Face ID is optional and off unless you turn it on. It is handled by iOS. Dotkeep never receives your face data; iOS only tells the app whether the match succeeded.</p>
+<p>On Android, opening with a fingerprint or face is also optional and off unless you turn it on. Android handles it. Dotkeep never receives your fingerprint or face data.</p>
 
 <h2>Purchases</h2>
 <p>Dotkeep Pro is sold through the App Store and processed by Apple. Dotkeep learns only whether Pro is active. It never receives your name, payment details or Apple Account. Apple may share anonymous, aggregated sales reports with us, as it does for every developer.</p>
+<p>On Android, Dotkeep Pro is sold through Google Play and processed by Google. Dotkeep learns only whether Pro is active. It never receives your name, payment details or Google Account.</p>
 
 <h2>Exports</h2>
 <p>If you export an item to Photos, Files or the share sheet, that copy is not encrypted and is handled by wherever you send it. Dotkeep tells you this before the export.</p>
